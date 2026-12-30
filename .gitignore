@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .env
 
+day2db_backup.sql
